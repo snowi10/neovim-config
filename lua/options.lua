@@ -1,5 +1,4 @@
 -- use 'h: <option>' to see definitions.
-
 vim.opt.completeopt = {"menu", "menuone", "noselect"} 	-- menu
 vim.opt.shiftwidth = 4  				-- tab 4 spaces
 vim.opt.number = true					-- add numbers to each line on left side
