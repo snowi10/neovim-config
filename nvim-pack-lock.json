@@ -1,5 +1,9 @@
 {
   "plugins": {
+    "alpha-nvim": {
+      "rev": "4ba26e41990c11620c96c0e1cff20eab65efde4a",
+      "src": "https://github.com/goolord/alpha-nvim"
+    },
     "fd": {
       "rev": "c7b1b2ea368431541c30f230601a6ed2f3307e7b",
       "src": "https://github.com/sharkdp/fd"
