@@ -8,6 +8,10 @@
       "rev": "c7b1b2ea368431541c30f230601a6ed2f3307e7b",
       "src": "https://github.com/sharkdp/fd"
     },
+    "lualine.nvim": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim"
+    },
     "nvim-tree.lua": {
       "rev": "5e2baa1eac757e25d707e926348524e7ae3b2b81",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
