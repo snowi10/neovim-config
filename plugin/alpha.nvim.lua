@@ -1,4 +1,4 @@
--- startup screen
+-- Startup screen
 vim.pack.add({
     { src = "https://github.com/goolord/alpha-nvim" }
 })
@@ -42,7 +42,7 @@ dashboard.section.header.val = {
 
 
 
--- menu options
+-- Menu options
 dashboard.section.buttons.val = {
     dashboard.button( "e", "  > New file" , ":ene <BAR> startinsert <CR>"),
     dashboard.button( "ff", "󰈞  > Find file", ":Telescope find_files<CR>"),

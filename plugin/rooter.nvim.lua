@@ -1,4 +1,4 @@
--- root directory management
+-- Root directory management
 vim.pack.add({
     { src =  "https://github.com/wsdjeg/rooter.nvim" }
 })
