@@ -1,9 +1,9 @@
-# noevim-config
+# neovim-config
 My Neovim configuration files.
 ## Startup Screen
-![My Neovim startup screen](assets/startup_screen.png) 
+![My Neovim startup screen](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/startup_screen.png) 
 ## Workspace Example
-![Example of working in my configured Neovim](assets/workspace_example.png)
+![Example of working in my configured Neovim](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/workspace_example.png)
 ## Plugins
 - Startup screen: https://github.com/goolord/alpha-nvim
 - Colorcheme: https://github.com/uhs-robert/oasis.nvim
