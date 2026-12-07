@@ -1,11 +1,15 @@
 {
   "plugins": {
     "alpha-nvim": {
-      "rev": "4ba26e41990c11620c96c0e1cff20eab65efde4a",
+      "rev": "ca9234193c87a12e2482649d3f08f2447f76ef08",
       "src": "https://github.com/goolord/alpha-nvim"
     },
+    "barbar.nvim": {
+      "rev": "337ecfadb8bf005050990bf2f624dc4fc828dabd",
+      "src": "https://github.com/romgrk/barbar.nvim"
+    },
     "fd": {
-      "rev": "c7b1b2ea368431541c30f230601a6ed2f3307e7b",
+      "rev": "10f33263de173eb636121cc16827d29fbbef27ee",
       "src": "https://github.com/sharkdp/fd"
     },
     "lualine.nvim": {
@@ -13,15 +17,15 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "nvim-tree.lua": {
-      "rev": "5e2baa1eac757e25d707e926348524e7ae3b2b81",
+      "rev": "63b7330372413763319678e97cd8fba525d64994",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
     },
     "nvim-treesitter": {
-      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oasis.nvim": {
@@ -32,9 +36,9 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
-    "rooter.nvim": {
-      "rev": "e052796c241d244446e670f1216e73d8ab3e121f",
-      "src": "https://github.com/wsdjeg/rooter.nvim"
+    "project.nvim": {
+      "rev": "a9544da01456eb0e1230eb41075dc062666c6497",
+      "src": "https://github.com/DrKJeff16/project.nvim"
     },
     "telescope.nvim": {
       "rev": "1e1bab730218eaf97fce743be3f56e51075928ac",
