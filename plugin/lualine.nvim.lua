@@ -7,7 +7,7 @@ require("lualine").setup({
 	extensions = { "quickfix" },
 	sections = {
 		lualine_b = { "branch" },
-		lualine_x = { "fileformat", "filetype" },
-		lualine_z = {}
+		lualine_x = { "filetype" },
+		lualine_y = {}
 	}
 })
