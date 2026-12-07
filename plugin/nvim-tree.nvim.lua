@@ -11,6 +11,6 @@ require("nvim-tree").setup({
 	update_root = true
     },
     view = {
-	width = 45
+	width = 40
     }
 })
