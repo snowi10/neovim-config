@@ -8,9 +8,9 @@ My Neovim configuration files.
 - Startup screen: https://github.com/goolord/alpha-nvim
 - Colorcheme: https://github.com/uhs-robert/oasis.nvim
 - Highlighting: https://github.com/nvim-treesitter/nvim-treesitter
-- Intellisense: https://github.com/uhs-robert/oasis.nvim
+- Intellisense: https://github.com/neoclide/coc.nvim
 - Status line: https://github.com/nvim-lualine/lualine.nvim
 - File explorer: https://github.com/nvim-tree/nvim-tree.lua
 - File finder: https://github.com/nvim-telescope/telescope.nvim
-- Working directory: https://github.com/wsdjeg/rooter.nvim
+- Project Management: https://github.com/DrKJeff16/project.nvim
 - Icons: https://github.com/nvim-tree/nvim-web-devicons
