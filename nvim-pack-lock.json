@@ -25,7 +25,7 @@
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons": {
-      "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
+      "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oasis.nvim": {
@@ -37,7 +37,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "project.nvim": {
-      "rev": "a9544da01456eb0e1230eb41075dc062666c6497",
+      "rev": "6d15f243e3ef5b45a5f5af757f5f02143f00ca32",
       "src": "https://github.com/DrKJeff16/project.nvim"
     },
     "telescope.nvim": {

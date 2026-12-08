@@ -3,4 +3,6 @@ vim.pack.add({
   { src = "https://github.com/DrKJeff16/project.nvim" },
 })
 
-require("project").setup()
+require("project").setup({
+	default_naming = "dir"
+})
