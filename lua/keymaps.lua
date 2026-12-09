@@ -9,7 +9,7 @@ vim.keymap.set("n", " ", "<Nop>", { silent = true, remap = false })
 vim.g.mapleader = ' '
 
 -- Escape terminal mode
-vim.keymap.set("t", "<ESC>", "<C-\\><C-n>", { noremap = true })
+vim.keymap.set("t", "<leader><ESC>", "<C-\\><C-n>", { noremap = true })
 
 -- Open nvim-tree
 vim.keymap.set("n", "<leader>ot", "<cmd>NvimTreeOpen<CR>", { desc = "Open file tree" })
