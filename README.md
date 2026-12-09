@@ -6,7 +6,9 @@ My Neovim configuration files.
 ![Example of working in my configured Neovim](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/workspace_example.png)
 ## Plugins
 - Startup screen: https://github.com/goolord/alpha-nvim
-- Colorcheme: https://github.com/uhs-robert/oasis.nvim
+- Colorcheme: 
+    - Current: https://github.com/bluz71/vim-nightfly-colors
+    - Others: https://github.com/uhs-robert/oasis.nvim
 - Highlighting: https://github.com/nvim-treesitter/nvim-treesitter
 - Intellisense: https://github.com/neoclide/coc.nvim
 - Status line: https://github.com/nvim-lualine/lualine.nvim
