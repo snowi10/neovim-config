@@ -3,7 +3,7 @@ My Neovim configuration files.
 ## Workspace Example
 
 <details>
-<summary>Click to see images of my Neovim</summary>
+<summary>Click to see images of my Neovim setup</summary>
 
 ### Startup Screen
 ![My Neovim startup screen](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/startup_screen.png) 
