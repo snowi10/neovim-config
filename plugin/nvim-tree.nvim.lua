@@ -18,7 +18,9 @@ require("nvim-tree").setup({
 			enable = true,
 			open_win_config = {
 				border = "rounded",
-				height = 100
+				height = 100,
+				row = 100,
+				col = 100
 			}
 		}
     },
