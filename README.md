@@ -1,9 +1,17 @@
 # neovim-config
 My Neovim configuration files.
+## Workspace Example
+<details>
+<summary>Click to see images of my Neovim</summary>
 ## Startup Screen
 ![My Neovim startup screen](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/startup_screen.png) 
-## Workspace Example
-![Example of working in my configured Neovim](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/workspace_example.png)
+## Main Workspace
+![Example of working in my configured Neovim](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/main_workspace.png)
+## File Explorer
+![My Neovim file explorer](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/file_explorer.png)
+## File Finder
+![My Neovim file finder](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/file_finder.png)
+</details>
 ## Plugins
 - Startup screen: https://github.com/goolord/alpha-nvim
 - Colorcheme: 

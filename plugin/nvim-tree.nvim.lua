@@ -11,9 +11,22 @@ require("nvim-tree").setup({
 		update_root = true
     },
     view = {
-		width = 40
+		width = {
+			min = 40,
+		},
+		float = {
+			enable = true,
+			open_win_config = {
+				border = "rounded",
+				height = 100
+			}
+		}
     },
 	filters = {
 		git_ignored = false
 	}
 })
+
+vim.cmd([[
+	:hi NvimTreeNormalFloatBorder guifg=#c3ccdc guibg=#011627
+]])
