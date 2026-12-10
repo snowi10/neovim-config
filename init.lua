@@ -9,7 +9,7 @@ vim.g.loaded_netrwPlugin = 1
 vim.o.shell = "powershell.exe"
 
 -- Highlighting with treesitter
-vim.api.nvim_create_autocmd('FileType', {
+vim.api.nvim_create_autocmd("FileType", {
     pattern = { "javascript", "jsx", "java", "c", "python", "html", "css" },
     callback = function() vim.treesitter.start() end,
 })
