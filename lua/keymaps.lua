@@ -12,7 +12,7 @@ vim.g.mapleader = ' '
 vim.keymap.set("t", "<leader><ESC>", "<C-\\><C-n>", { noremap = true })
 
 -- Open nvim-tree
-vim.keymap.set("n", "<leader>ot", "<cmd>NvimTreeOpen<CR>", { desc = "Open file tree" })
+vim.keymap.set("n", "<leader>e", "<cmd>NvimTreeToggle<CR>", { desc = "Open file tree" })
 
 -- Open telescope projects
-vim.keymap.set("n", "<leader>op", "<cmd>Telescope projects<CR>", { desc = "Open projects" })
+vim.keymap.set("n", "<leader>p", "<cmd>Telescope projects<CR>", { desc = "Open projects" })
