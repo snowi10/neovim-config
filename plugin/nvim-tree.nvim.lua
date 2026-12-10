@@ -27,6 +27,4 @@ require("nvim-tree").setup({
 	}
 })
 
-vim.cmd([[
-	:hi NvimTreeNormalFloatBorder guifg=#c3ccdc guibg=#011627
-]])
+vim.cmd("hi NvimTreeNormalFloatBorder guifg=#c3ccdc guibg=#011627")
