@@ -13,3 +13,5 @@ vim.keymap.set("n", "<leader>fg", builtin.live_grep, { desc = "Telescope live gr
 vim.keymap.set("n", "<leader>fb", builtin.buffers, { desc = "Telescope buffers" })
 
 require("telescope").load_extension("projects")
+
+vim.cmd("hi FloatBorderTransparent guifg=#c3ccdc guibg=#011627")
