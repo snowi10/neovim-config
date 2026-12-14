@@ -18,9 +18,9 @@ require("nvim-tree").setup({
 			enable = true,
 			open_win_config = {
 				border = "rounded",
-				height = 100,
-				row = 100,
-				col = 100
+				height = 500,
+				row = 500,
+				col = 500
 			}
 		}
     },
@@ -29,4 +29,7 @@ require("nvim-tree").setup({
 	}
 })
 
-vim.cmd("hi NvimTreeNormalFloatBorder guifg=#c3ccdc guibg=#011627")
+vim.cmd([[
+	hi NvimTreeNormalFloatBorder guibg=none
+	hi NormalFloat guibg=none
+]])

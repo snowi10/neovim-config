@@ -14,4 +14,6 @@ vim.keymap.set("n", "<leader>fb", builtin.buffers, { desc = "Telescope buffers" 
 
 require("telescope").load_extension("projects")
 
-vim.cmd("hi FloatBorderTransparent guifg=#c3ccdc guibg=#011627")
+vim.cmd([[
+	hi FloatBorderTransparent guifg=#c3ccdc guibg=none
+]])
