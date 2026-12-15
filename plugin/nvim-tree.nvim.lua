@@ -31,5 +31,5 @@ require("nvim-tree").setup({
 
 vim.cmd([[
 	hi NvimTreeNormalFloatBorder guibg=none
-	hi NormalFloat guibg=none
+	hi NvimTreeNormalFloat guibg=none
 ]])

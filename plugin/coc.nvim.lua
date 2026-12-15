@@ -32,3 +32,7 @@ keyset('n', 'gy', '<Plug>(coc-type-definition)', { silent = true })
 keyset('n', 'gi', '<Plug>(coc-implementation)', { silent = true })
 keyset('n', 'gr', '<Plug>(coc-references)', { silent = true })
 keyset('n', '<leader>rn', '<Plug>(coc-rename)', { silent = true })
+
+vim.cmd([[
+	hi CocFloating guibg=#09243a
+]])
