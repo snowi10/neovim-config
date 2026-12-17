@@ -1,4 +1,4 @@
-# neovim-config
+# nvim
 My Neovim configuration files.
 ## Workspace Example
 ### Startup Screen
