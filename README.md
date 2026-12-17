@@ -1,6 +1,6 @@
 # nvim
 My Neovim configuration files.
-## Workspace Example
+## Images
 ### Startup Screen
 ![My Neovim startup screen](https://raw.githubusercontent.com/snowi10/neovim-config/refs/heads/master/assets/startup_screen.png) 
 ### Main Workspace
